@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care Clothing | Cart</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Spartan:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+  
+
+    /* 🌸 Header */
+    
+  
+
+    #mobile {
+      display: none;
+      cursor: pointer;
+    }
+
+    /* 🛒 Banner */
+    #cart-banner {
+      background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.2)),
+                  url('cart banner.jpg') center/cover no-repeat;
+      text-align: center;
+      padding: 120px 20px;
+      color: white;
+    }
+
+    #cart-banner h1 {
+      font-size: 2.8rem;
+      font-weight: 700;
+    }
+
+    #cart-banner p {
+      font-size: 1.1rem;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    /* 🧺 Cart Section */
+    #cart {
+      padding: 80px 8%;
+      background-color: #fff6f8;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    thead {
+      background-color: #088178;
+      color: white;
+    }
+
+    th, td {
+      padding: 16px 20px;
+      text-align: center;
+      font-size: 1rem;
+    }
+
+    td img {
+      width: 75px;
+      height: 80px;
+      border-radius: 8px;
+      object-fit: cover;
+    }
+
+    td i {
+      color: #e74c3c;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    td i:hover {
+      color: #c0392b;
+    }
+
+    td input {
+      width: 60px;
+      border: 1px solid #ccc;
+      padding: 6px;
+      text-align: center;
+      border-radius: 5px;
+    }
+
+    /* 💳 Summary Box */
+    .cart-total {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 40px;
+    }
+
+    .cart-summary {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      width: 340px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    .cart-summary h3 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    .cart-summary div {
+      display: flex;
+      justify-content: space-between;
+      margin: 10px 0;
+      color: #555;
+    }
+
+    .checkout-btn {
+      width: 100%;
+      background-color: #088178;
+      color: white;
+      padding: 12px 0;
+      border: none;
+      border-radius: 30px;
+      font-size: 1rem;
+      font-weight: 600;
+      margin-top: 15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .checkout-btn:hover {
+      background-color: #4fa96a;
+    }
+
+    
+
+    @media (max-width: 768px) {
+  #navbar {
+    position: absolute;
+    top: 100px;
+    right: -100%;
+    width: 100%;
+    background: #E3E6F3;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 30px 0;
+    transition: all 0.4s ease;
+  }
+
+  #navbar.active {
+    right: 0;
+  }
+
+  #mobile {
+    display: flex;
+    font-size: 26px;
+    color: #1a1a1a;
+  }
+
+  
+
+ 
+
+  
+}
+  </style>
+</head>
+
+<body>
+  <section id="header">
+    <a href="#"><img src="logo.png" height="250px"></a>
+    <ul id="navbar" >
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a class="active" href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+    </ul>
+    <div id="mobile"><i id="bar" class="fa-solid fa-bars"></i></div>
+  </section>
+
+  <section id="cart-banner">
+    <h1 style="color: #fff;">Your Shopping Cart</h1>
+    <p style="color: #fff;">Review your selected items before checkout</p>
+  </section>
+
+  <section id="cart">
+    <table>
+      <thead>
+        <tr>
+          <th>Remove</th>
+          <th>Image</th>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Quantity</th>
+          <th>Subtotal</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Remove"><i class="far fa-times-circle"></i></td>
+          <td data-label="Image"><img src="image 1.png" alt=""></td>
+          <td data-label="Product">Printed Girl Co Ord Set</td>
+          <td data-label="Price">Rs 1,990</td>
+          <td data-label="Quantity"><input type="number" value="1"></td>
+          <td data-label="Subtotal">Rs 1,990</td>
+        </tr>
+        <tr>
+          <td data-label="Remove"><i class="far fa-times-circle"></i></td>
+          <td data-label="Image"><img src="image 2.png" alt=""></td>
+          <td data-label="Product">Pastel Co-ord Set</td>
+          <td data-label="Price">Rs 1,990</td>
+          <td data-label="Quantity"><input type="number" value="1"></td>
+          <td data-label="Subtotal">Rs 1,990</td>
+        </tr>
+        <tr>
+          <td data-label="Remove"><i class="far fa-times-circle"></i></td>
+          <td data-label="Image"><img src="image 3.png" alt=""></td>
+          <td data-label="Product">Printed Girl Co Ord Sett</td>
+          <td data-label="Price">Rs 1,990</td>
+          <td data-label="Quantity"><input type="number" value="1"></td>
+          <td data-label="Subtotal">Rs 1,990</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="cart-total">
+      <div class="cart-summary">
+        <h3>Cart Summary</h3>
+        <div><span>Subtotal</span><span>Rs 5,970</span></div>
+        <div><span>Shipping</span><span>Rs 200</span></div>
+        <hr>
+        <div><strong>Total</strong><strong>Rs 6,170</strong></div>
+        <button class="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </div>
+  </section>
+
+<section class="newsletter-section">
+    <div class="newsletter-container">
+      <div class="newsletter-text">
+        <h2><em>Sign Up For <strong>NewsLetters</strong></em></h2>
+        <p>
+          Get E-mail updates about our latest shop and
+          <span>special offers</span>
+        </p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email address" />
+        <button>Sign Up</button>
+      </div>
+    </div>
+  </section>
+<footer class="footer">
+    <div class="footer-container">
+      <!-- Left Section -->
+      <div class="footer-left">
+        <h2 class="logo">Care</h2>
+        <h4>Contact</h4>
+        <p><strong>Address:</strong> 562 Wellington Road, Street 32, San Francisco</p>
+        <p><strong>Phone:</strong> +01 2222 365 / (+91) 01 2345 6789</p>
+        <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
+
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Middle Section -->
+      <div class="footer-middle">
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Delivery Information</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>My Account</h4>
+          <ul>
+            <li><a href="#">Sign In</a></li>
+            <li><a href="#">View Cart</a></li>
+            <li><a href="#">My Wishlist</a></li>
+            <li><a href="#">Track My Order</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Right Section -->
+      <div class="footer-right">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="app-buttons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+            alt="App Store">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+            alt="Google Play">
+        </div>
+
+        <p>Secured Payment Gateways</p>
+        <div class="payment-icons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Old_Visa_Logo.svg" alt="Visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+        </div>
+
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025. Care — All Rights Reserved</p>
+    </div>
+  </footer>
+
+
+  <script>
+    const bar = document.getElementById('bar');
+    const nav = document.getElementById('navbar');
+    bar.addEventListener('click', () => nav.classList.toggle('active'));
+  </script>
+</body>
+</html>

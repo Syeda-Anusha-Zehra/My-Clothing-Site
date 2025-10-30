@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Care Clothing | Blog</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+/* 🌈 General Reset */
+
+/* 🌸 Navbar */
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+  background: #E3E6F3;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+  height: 100px;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+#navbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#navbar li {
+  list-style: none;
+  padding: 0 20px;
+  position: relative;
+}
+
+#navbar li a {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  transition: 0.3s ease;
+}
+
+/* ✅ Hover & Active Color */
+#navbar li a:hover,
+#navbar li a.active {
+  color: #088178;
+}
+
+/* ✅ Green underline below active/hovered item */
+#navbar li a.active::after,
+#navbar li a:hover::after {
+  content: "";
+  width: 30%;
+  height: 2px;
+  background: #088178;
+  position: absolute;
+  bottom: -4px;
+  left: 20px;
+  transition: 0.3s;
+}
+
+/* 🌈 Banner Section */
+#blog-banner {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.5), rgba(0,0,0,0.2)), 
+              url('blog banner.jpg') center/cover no-repeat;
+  color: #fff;
+  text-align: center;
+  padding: 120px 20px;
+}
+
+#blog-banner h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+#blog-banner p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+#blog-banner .btn {
+  background-color: #2ecc71;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#blog-banner .btn:hover {
+  background-color: #27ae60;
+}
+
+/* 📰 Blog Section */
+#blog {
+  width: 100%;
+  padding: 80px 120px;
+}
+
+.blog-box {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 80px;
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.blog-img {
+  flex: 1;
+  position: relative;
+  max-width: 45%;
+}
+
+.blog-img img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.blog-img .date {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: rgba(220, 220, 220, 0.7);
+}
+
+/* Text Section */
+.blog-details {
+  flex: 1;
+  padding: 30px 20px;
+}
+
+.blog-details h3 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.blog-details p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.blog-details a {
+  color: #63c77c;
+  text-transform: uppercase;
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: 2px solid #63c77c;
+  padding-bottom: 3px;
+  transition: 0.3s;
+}
+
+.blog-details a:hover {
+  color: #222;
+  border-color: #222;
+}
+
+
+
+/* Responsive Navbar Icon */
+#mobile {
+  display: none;
+  cursor: pointer;
+}
+
+/* 🌍 RESPONSIVE DESIGN */
+@media (max-width: 1024px) {
+  #header {
+    padding: 0 40px;
+  }
+  #blog {
+    padding: 60px 60px;
+  }
+  .blog-box {
+    flex-wrap: wrap;
+  }
+  .blog-img, .blog-details {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  #navbar {
+    position: absolute;
+    top: 100px;
+    right: -100%;
+    width: 100%;
+    background: #E3E6F3;
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 30px 0;
+    transition: all 0.4s ease;
+  }
+
+  #navbar.active {
+    right: 0;
+  }
+
+  #mobile {
+    display: flex;
+    font-size: 26px;
+    color: #1a1a1a;
+  }
+
+  .blog-box {
+    flex-direction: column;
+  }
+
+  #blog {
+    padding: 40px 20px;
+  }
+
+ 
+
+  
+}
+
+@media (max-width: 480px) {
+  #blog-banner h1 {
+    font-size: 2rem;
+  }
+  .newsletter-form {
+    width: 100%;
+  }
+}
+  </style>
+</head>
+<body>
+
+  <!-- 🌸 Header -->
+  <section id="header">
+    <a href="#"><img src="logo.png" class="logo" height="250px" /></a>
+    <div>
+      <ul id="navbar">
+        <li><a  href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a class="active" href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+      </ul>
+    </div>
+    <div id="mobile">
+      <i class="fas fa-bars"></i>
+    </div>
+  </section>
+
+  <!-- 🌈 Banner -->
+  <section id="blog-banner">
+    <h1 style="color: #fff;">Welcome to Our Blog</h1>
+    <p style="color: #fff;">Explore the latest fashion trends, styling tips & Care updates</p>
+    <a href="#blog" class="btn">Explore Now</a>
+  </section>
+
+  <!-- 📰 Blog Section -->
+  <section id="blog">
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="b1.jpg" alt="Blog Image 1">
+        <h2 class="date">12/01</h2>
+      </div>
+      <div class="blog-details">
+        <h3>How to Style a Quiff</h3>
+        <p>Kickstarter man braid godard coloring book. Raclette waistcoat selfies yr wolf chartreuse hexagon irony godard aesthetic.</p>
+        <a href="#">Continue Reading</a>
+      </div>
+    </div>
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="b2.jpg" alt="Blog Image 2">
+        <h2 class="date">11/26</h2>
+      </div>
+      <div class="blog-details">
+        <h3>Must-Have Skater Girl Items</h3>
+        <p>Kickstarter man braid godard coloring book. Raclette waistcoat selfies yr wolf chartreuse hexagon irony godard.</p>
+        <a href="#">Continue Reading</a>
+      </div>
+    </div>
+
+    <div class="blog-box">
+      <div class="blog-img">
+        <img src="b3.jpg" alt="Blog Image 3">
+        <h2 class="date">10/15</h2>
+      </div>
+      <div class="blog-details">
+        <h3>Trendy Layering Tips for Winter</h3>
+        <p>Explore the latest winter layering hacks with Care. Learn how to keep warm while staying stylish.</p>
+        <a href="#">Continue Reading</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter-section">
+    <div class="newsletter-container">
+      <div class="newsletter-text">
+        <h2><em>Sign Up For <strong>NewsLetters</strong></em></h2>
+        <p>Get E-mail updates about our latest shop and <span>special offers</span></p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email address" />
+        <button>Sign Up</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h2 class="logo">Care</h2>
+        <h4>Contact</h4>
+        <p><strong>Address:</strong> 562 Wellington Road, Street 32, San Francisco</p>
+        <p><strong>Phone:</strong> +01 2222 365 / (+91) 01 2345 6789</p>
+        <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-middle">
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Delivery Information</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>My Account</h4>
+          <ul>
+            <li><a href="#">Sign In</a></li>
+            <li><a href="#">View Cart</a></li>
+            <li><a href="#">My Wishlist</a></li>
+            <li><a href="#">Track My Order</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="app-buttons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+        </div>
+        <p>Secured Payment Gateways</p>
+        <div class="payment-icons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Old_Visa_Logo.svg" alt="Visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025. Care — All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- ✅ JavaScript for Hamburger Menu -->
+  <script>
+    const mobileMenu = document.querySelector('#mobile');
+    const navbar = document.querySelector('#navbar');
+
+    mobileMenu.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

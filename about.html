@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Care Clothing | About Us</title>
+
+  <!-- 🌸 Fonts & Icons -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Spartan:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* 🌸 Navbar */
+    #header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 80px;
+      background: #E3E6F3;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+      height: 100px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    #navbar {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #navbar li {
+      list-style: none;
+      padding: 0 20px;
+      position: relative;
+    }
+
+    #navbar li a {
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 600;
+      color: #1a1a1a;
+      letter-spacing: 0.5px;
+      transition: all 0.3s ease;
+    }
+
+    #navbar li a:hover,
+    #navbar li a.active {
+      color: #088178;
+    }
+
+    #navbar li a.active::after,
+    #navbar li a:hover::after {
+      content: "";
+      width: 35%;
+      height: 2px;
+      background: #088178;
+      position: absolute;
+      bottom: -4px;
+      left: 20px;
+      transition: 0.3s;
+      border-radius: 2px;
+    }
+
+    #navbar li a i {
+      font-size: 18px;
+      color: #1a1a1a;
+      transition: 0.3s ease;
+    }
+
+    #navbar li a i:hover {
+      color: #088178;
+    }
+
+    /* ✅ Hamburger Menu Icon */
+    #mobile {
+      display: none;
+      cursor: pointer;
+    }
+    #mobile i {
+      font-size: 26px;
+      color: #1a1a1a;
+    }
+
+    /* 🌈 About Banner */
+    #about-banner {
+      background: linear-gradient(
+          to right,
+          rgba(0, 0, 0, 0.5),
+          rgba(0, 0, 0, 0.3)
+        ),
+        url('about banner.png') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    #about-banner h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    #about-banner p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* 🌿 About Section */
+    /* 🌿 About Section */
+/* 🌿 About Section */
+#about {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* ✅ center kar dia to equal gap nahi banega */
+  padding: 100px 100px;
+  gap: 150px; /* 🔹 gap kam kar dia */
+  flex-wrap: nowrap;
+  background-color: #fff;
+}
+
+.about-img img {
+  width: 100%;
+  max-width: 430px; /* 🔹 thoda chhota taake content close aaye */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.about-content {
+  max-width: 520px;
+}
+
+.about-content h2 {
+  font-size: 2.2rem;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.about-content a {
+  background: #63c77c;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.about-content a:hover {
+  background: #27ae60;
+}
+
+/* 📱 Responsive design */
+@media (max-width: 768px) {
+  #about {
+    flex-direction: column;
+    padding: 60px 30px;
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .about-img img {
+    max-width: 100%;
+  }
+
+  .about-content {
+    max-width: 100%;
+  }
+}
+
+
+
+    /* 🌸 Mission & Vision Section */
+    #mission {
+      text-align: center;
+      padding: 80px 100px;
+      background: #f9f9fb;
+    }
+
+    #mission h2 {
+      font-size: 2.2rem;
+      margin-bottom: 50px;
+      color: #222;
+    }
+
+    .mission-container {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .mission-box {
+      background: #fff;
+      padding: 40px 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      max-width: 350px;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .mission-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    }
+
+    .mission-box i {
+      font-size: 2rem;
+      color: #63c77c;
+      margin-bottom: 15px;
+    }
+
+    .mission-box h3 {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .mission-box p {
+      color: #555;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    /* 👥 Goal Section */
+    #goal {
+      text-align: center;
+      background-color: #fff6f8;
+      padding: 80px 80px;
+    }
+
+    #goal h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #222;
+      margin-bottom: 20px;
+    }
+
+    #goal p {
+      color: #555;
+      font-size: 1.1rem;
+      max-width: 700px;
+      margin: 0 auto 60px auto;
+      line-height: 1.6;
+    }
+
+    .goal-container {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .goal-box {
+      background-color: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+      width: 300px;
+      padding: 25px;
+      transition: 0.3s ease;
+    }
+
+    .goal-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .goal-box img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 20px;
+    }
+
+    .goal-box h3 {
+      font-size: 1.4rem;
+      color: #e76f51;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    /* ✅ RESPONSIVE DESIGN */
+    @media (max-width: 1024px) {
+      #header {
+        padding: 0 40px;
+      }
+
+      #about {
+        padding: 80px 60px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      #navbar {
+        position: absolute;
+        top: 100px;
+        right: -100%;
+        width: 100%;
+        background: #E3E6F3;
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+        transition: all 0.4s ease;
+        padding: 30px 0;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      #navbar.active {
+        right: 0;
+      }
+
+      #mobile {
+        display: flex;
+      }
+
+      #about {
+        flex-direction: column;
+        padding: 60px 30px;
+      }
+
+      #mission, #goal {
+        padding: 60px 30px;
+      }
+
+      #about-banner h1 {
+        font-size: 2rem;
+      }
+
+      #about-banner p {
+        font-size: 1rem;
+      }
+
+      .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+      }
+
+      .newsletter-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #about-banner {
+        padding: 80px 10px;
+      }
+
+      .about-content h2 {
+        font-size: 1.6rem;
+      }
+
+      #mission h2, #goal h2 {
+        font-size: 1.8rem;
+      }
+
+      .mission-box, .goal-box {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- 🌸 Navbar -->
+  <section id="header">
+    <a href="#"><img src="logo.png" class="logo" height="250px" /></a>
+
+    <div>
+      <ul id="navbar">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a class="active" href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a></li>
+      </ul>
+    </div>
+
+    <div id="mobile">
+      <i class="fas fa-bars"></i>
+    </div>
+  </section>
+
+  <!-- 🌈 About Banner -->
+  <section id="about-banner">
+    <h1 style="color: #fff;">About Care Clothing</h1>
+    <p style="color: #fff;">Redefining fashion with comfort, confidence, and care.</p>
+  </section>
+
+  <!-- 🧵 About Section -->
+<!-- 🧵 About Section -->
+<section id="about">
+  <div class="about-img">
+    <img src="about us.jpg" alt="About Us Image" />
+  </div>
+
+  <div class="about-content">
+    <h2>Who We Are</h2>
+    <p>
+      At Care Clothing, we believe fashion is more than just style — it's about expressing who you are. 
+      Since our founding, we’ve been committed to creating timeless designs that merge elegance, comfort, 
+      and sustainability.
+    </p>
+    <a href="shop.html">Shop Now</a>
+  </div>
+</section>
+
+
+  <!-- 🌿 Mission & Vision -->
+  <section id="mission">
+    <h2>Our Purpose</h2>
+    <div class="mission-container">
+      <div class="mission-box">
+        <i class="fas fa-leaf"></i>
+        <h3>Our Mission</h3>
+        <p>To design clothing that not only looks good but also feels good — focusing on comfort, quality, and sustainable materials.</p>
+      </div>
+      <div class="mission-box">
+        <i class="fas fa-eye"></i>
+        <h3>Our Vision</h3>
+        <p>To become a leading ethical fashion brand that inspires people to embrace individuality with confidence and care.</p>
+      </div>
+      <div class="mission-box">
+        <i class="fas fa-heart"></i>
+        <h3>Our Values</h3>
+        <p>Integrity, inclusivity, and innovation are at the heart of everything we create at Care Clothing.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 👥 Goal Section -->
+  <section id="goal">
+    <h2>Our Goal</h2>
+    <p>At Care, our goal is to inspire confidence and bring comfort through modern, elegant clothing that celebrates every woman’s unique beauty.</p>
+    <div class="goal-container">
+      <div class="goal-box">
+        <img src="a4.png" alt="Quality" />
+        <h3>Quality</h3>
+        <p>We focus on using premium fabrics and expert craftsmanship to ensure every piece feels luxurious and lasts longer.</p>
+      </div>
+      <div class="goal-box">
+        <img src="a3.jpg" alt="Style" />
+        <h3>Style</h3>
+        <p>Our collections blend comfort with contemporary fashion, creating looks that are both timeless and trendy.</p>
+      </div>
+      <div class="goal-box">
+        <img src="a5.jpg" alt="Confidence" />
+        <h3>Confidence</h3>
+        <p>Each design is made to empower women to feel confident, bold, and beautiful in their own skin.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌸 Newsletter -->
+  <section class="newsletter-section">
+    <div class="newsletter-container">
+      <div class="newsletter-text">
+        <h2><em>Sign Up For <strong>NewsLetters</strong></em></h2>
+        <p>Get E-mail updates about our latest shop and <span>special offers</span></p>
+      </div>
+      <div class="newsletter-form">
+        <input type="email" placeholder="Your email address" />
+        <button>Sign Up</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 🌿 Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <h2 class="logo">Care</h2>
+        <h4>Contact</h4>
+        <p><strong>Address:</strong> 562 Wellington Road, Street 32, San Francisco</p>
+        <p><strong>Phone:</strong> +01 2222 365 / (+91) 01 2345 6789</p>
+        <p><strong>Hours:</strong> 10:00 - 18:00, Mon - Sat</p>
+        <h4>Follow Us</h4>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-middle">
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Delivery Information</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>My Account</h4>
+          <ul>
+            <li><a href="#">Sign In</a></li>
+            <li><a href="#">View Cart</a></li>
+            <li><a href="#">My Wishlist</a></li>
+            <li><a href="#">Track My Order</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-right">
+        <h4>Install App</h4>
+        <p>From App Store or Google Play</p>
+        <div class="app-buttons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" alt="App Store">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Google Play">
+        </div>
+        <p>Secured Payment Gateways</p>
+        <div class="payment-icons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Old_Visa_Logo.svg" alt="Visa">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025. Care — All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- ✅ JS for menu -->
+  <script>
+    const mobileMenu = document.querySelector('#mobile');
+    const navbar = document.querySelector('#navbar');
+    mobileMenu.addEventListener('click', () => {
+      navbar.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
